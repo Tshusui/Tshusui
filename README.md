@@ -1,6 +1,4 @@
-### Tshusui
-
-`20y · 2006` — Independent developer behind **Mysivate**, an offline-first ecosystem for Hi-Res audio and minimalist Android utilities. Zero ads, zero tracking.
+### `2006` — Independent developer behind **Mysivate**, an offline-first ecosystem for Hi-Res audio and minimalist Android utilities. Zero ads, zero tracking.
 
 ---
 
