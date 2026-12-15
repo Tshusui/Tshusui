@@ -1,6 +1,6 @@
 # Tshusui
 
-`b. 2006 · Vietnam` — Independent developer, audiophile & creator behind **Mysivate**.
+`b. 2006 ` — Independent developer, audiophile & creator behind **Mysivate**.
 
 I build **100% offline, zero-tracking** Android applications and native audio engines from scratch. Most modern software trades speed and privacy for bloat, telemetry, and cloud lock-in — **Mysivate** exists to do the opposite: lightweight, self-contained tools you actually own.
 
